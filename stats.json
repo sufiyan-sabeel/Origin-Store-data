@@ -1,0 +1,36 @@
+{
+  "authors": 1557,
+  "categories": {
+    "Anime": 46,
+    "Browsers": 30,
+    "Customization": 113,
+    "Development": 71,
+    "Education": 32,
+    "Educational": 1,
+    "Games": 51,
+    "Health": 42,
+    "Media": 263,
+    "Music": 163,
+    "Privacy": 87,
+    "Productivity": 206,
+    "Reading": 68,
+    "Social": 82,
+    "Streaming": 1,
+    "TV": 1,
+    "Tools": 1,
+    "Utilities": 1,
+    "Utility": 657,
+    "media": 1,
+    "music": 1
+  },
+  "platforms": {
+    "Android": 1639,
+    "PC": 240,
+    "TV": 36,
+    "Windows": 2,
+    "pc": 1
+  },
+  "total": 1918,
+  "withDirectDownload": 294,
+  "withHash": 3
+}

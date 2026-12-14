@@ -1,0 +1,189 @@
+{
+  "appsJsonUrl": "https://raw.githubusercontent.com/sufiyan-sabeel/Origin-Store-Data/main/apps.json",
+  "maintenanceMode": false,
+  "maintenanceMessage": "Origin Store is being updated. Please check back in a little while.",
+  "announcement": "Origin Store 1.0 is here. Every listing shows where it came from, and Origin Verify tells you what it can and cannot prove before you install.",
+  "notice": {
+    "id": "notice-1-0",
+    "title": "What Origin Verify means",
+    "message": "A green signature check means the APK matches the certificate it was signed with, and the hash matches what the catalog published. It is not a malware scan. Read the report before you install anything.",
+    "show": true
+  },
+  "latestStoreVersion": "1.0.0",
+  "minStoreVersion": "1.0.0",
+  "storeDownloadUrl": "https://github.com/sufiyan-sabeel/Origin-Store/releases/latest",
+  "supportEmail": "riyazo65ckm@gmail.com",
+  "easterEggUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "socials": {
+    "github": "https://github.com/sufiyan-sabeel",
+    "x": "",
+    "discord": "",
+    "coffee": "https://sufiyan-sabeel.github.io/Origin-Store"
+  },
+  "donation": {
+    "kofiUrl": null,
+    "upiId": null,
+    "paypalUrl": null
+  },
+  "devProfile": {
+    "name": "Umaiz Sufiyan",
+    "bio": "Origin Store is an independent, open-source Android marketplace. Discover. Verify. Install.",
+    "image": "https://github.com/sufiyan-sabeel.png"
+  },
+  "faqs": [
+    {
+      "question": "What is Origin Store?",
+      "answer": "An open-source Android app marketplace. It reads a public catalog from GitHub, installs APKs from their official release pages, and shows you what it knows about each file before you install it. There is no account and no server of its own.",
+      "icon": "fa-circle-info"
+    },
+    {
+      "question": "Does Origin Verify scan for malware?",
+      "answer": "No. It reads the APK on your phone: package name, signing certificate, SHA-256, permissions, libraries and trackers. That proves integrity and identity, not safety. A file can be intact and correctly signed and still be something you do not want. Threat-intelligence results appear only when a service is configured for the catalog.",
+      "icon": "fa-shield-halved"
+    },
+    {
+      "question": "Where do downloads come from?",
+      "answer": "From each project's own GitHub release page, or the URL its catalog entry names. Origin Store does not host APKs and does not mirror them, so the publisher stays the source of truth.",
+      "icon": "fa-cloud-arrow-down"
+    },
+    {
+      "question": "Installation failed. Why?",
+      "answer": "Usually a signature mismatch. Android refuses to install a build signed with a different key over an existing one. Uninstall the installed copy first, then install again.",
+      "icon": "fa-file-signature"
+    },
+    {
+      "question": "How do I publish my app?",
+      "answer": "Open the Developer Publishing Center in the app. It builds a validated manifest and opens a pull request against the Origin-Store-Data catalog. You do not need an Origin account; GitHub authentication is needed to open the pull request.",
+      "icon": "fa-code-branch"
+    },
+    {
+      "question": "Does the store track me?",
+      "answer": "The app has no analytics and no account. Requests go to GitHub for the catalog and to whichever host serves the APK. Anything you inspect stays on your device.",
+      "icon": "fa-user-secret"
+    }
+  ],
+  "storefrontModules": [
+    {
+      "id": "origin-originals",
+      "type": "curved_apps",
+      "title": "Origin Originals",
+      "subtitle": "Apps built by the maker of Origin Store",
+      "appIds": [
+        "cloudzen",
+        "luma-music",
+        "genz-keyboard",
+        "memozen"
+      ],
+      "insertAfterCategory": 0.0,
+      "animation": "spark"
+    },
+    {
+      "id": "curated-row",
+      "type": "curved_apps",
+      "title": "Curated Spotlight",
+      "appIds": [
+        "youtube-revanced",
+        "MiCTS",
+        "meld",
+        "nextplayer",
+        "weathermaster",
+        "rivophoneapp",
+        "adaway",
+        "gallery",
+        "telephoto",
+        "messages",
+        "applock",
+        "librepods",
+        "sd-maid-se"
+      ]
+    },
+    {
+      "id": "recommended-bundles",
+      "type": "recommendation_bundles",
+      "title": "Recommended App Bundles",
+      "subtitle": "Collections of curated apps for your workflow",
+      "bundles": [
+        {
+          "id": "bundle-morphe-essentials",
+          "title": "Morphe Essentials",
+          "description": "Essential media and social apps, morphed for power.",
+          "badge": "Hot",
+          "icon": "fa-fire",
+          "appIds": [
+            "youtube-revanced",
+            "yt-music-revanced",
+            "google-photos-revanced",
+            "reddit-revanced",
+            "tiktok-revanced",
+            "instagram-piko",
+            "twitter-revanced"
+          ]
+        },
+        {
+          "id": "bundle-de-google",
+          "title": "De-Google",
+          "description": "Privacy-focused alternatives to stay independent.",
+          "badge": "Privacy",
+          "icon": "fa-user-secret",
+          "appIds": [
+            "rivophoneapp",
+            "gallery",
+            "messages",
+            "fossify-camera",
+            "brave",
+            "material-files",
+            "pixelplay",
+            "nextplayer",
+            "organic-maps"
+          ]
+        },
+        {
+          "id": "bundle-power-users",
+          "title": "Power Users",
+          "description": "Advanced tools for those who want total control.",
+          "badge": "Pro",
+          "icon": "fa-terminal",
+          "appIds": [
+            "shizuku",
+            "ventoid",
+            "universal-installer",
+            "com.pocketpalai",
+            "ashell-you",
+            "athena",
+            "disky",
+            "npatch",
+            "com.termux",
+            "dnsnet",
+            "sdk-monitor",
+            "antisplit-m"
+          ]
+        },
+        {
+          "id": "bundle-artcraft-suit",
+          "title": "Artcraft Suit",
+          "description": "A complete suit of ArtCraft Apps for Android.",
+          "icon": "fa-cubes",
+          "color": "linear-gradient(135deg, #6366f1, #ec4899)",
+          "appIds": [
+            "photocraft-android",
+            "vectorcraft-android",
+            "filmcraft-android",
+            "lightcraft-android",
+            "capcraft-android",
+            "effectcraft-android",
+            "designcraft-android",
+            "pdfcraft-android",
+            "wordcraft-android",
+            "gridcraft-android",
+            "deckcraft-android",
+            "soundcraft-android",
+            "cadcraft-android",
+            "figcraft-android",
+            "apelles-android"
+          ],
+          "badge": "Crazy"
+        }
+      ]
+    }
+  ]
+}

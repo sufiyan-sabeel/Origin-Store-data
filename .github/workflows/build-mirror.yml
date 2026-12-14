@@ -1,0 +1,69 @@
+name: Build mirror
+
+# Resolves every catalog listing against its repository and publishes mirror.json, so the
+# client does not have to make a live API call per app (and never hits a rate limit).
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  # Any change to the catalog or the resolver rebuilds the mirror, so a new listing never sits
+  # unresolved until the next daily run.
+  push:
+    branches: [main]
+    paths: ['apps.json', 'scripts/build_mirror.py', '.github/workflows/build-mirror.yml']
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 'Rebuild every repo, not just the uncached ones'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate the catalog first
+        run: python3 scripts/validate_catalog.py
+
+      - name: Resolve releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ inputs.full }}" = "true" ]; then rm -rf diagnostics/cache; fi
+          python3 scripts/build_mirror.py --all --workers 8
+
+      - name: Commit the mirror and the report
+        run: |
+          git config user.name "origin-store-bot"
+          git config user.email "actions@github.com"
+          git add mirror.json diagnostics/report.json diagnostics/SUMMARY.md
+          if git diff --cached --quiet; then
+            echo "mirror unchanged"
+          else
+            git commit -m "chore: rebuild mirror.json and catalog diagnostics"
+            # A human push can land while this job runs; rebase instead of failing the run.
+            git pull --rebase --autostash origin main || true
+            git push || { git pull --rebase --autostash origin main; git push; }
+          fi
+
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-diagnostics
+          path: |
+            diagnostics/report.json
+            diagnostics/SUMMARY.md
+          if-no-files-found: ignore
