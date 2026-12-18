@@ -10733,8 +10733,8 @@
       "name": "Sessions",
       "host": "github",
       "repo": "mohammadaliustad/sessions",
-      "state": "downloadable",
-      "reason": "release with an installer asset"
+      "state": "no-releases",
+      "reason": "repository has no published releases"
     },
     {
       "id": "birthdawn",
@@ -14637,8 +14637,8 @@
       "name": "Vish player ",
       "host": "github",
       "repo": "thegoatvishy-art/vish-player",
-      "state": "no-releases",
-      "reason": "repository has no published releases"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "gesture-flashlight",
