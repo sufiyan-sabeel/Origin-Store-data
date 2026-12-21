@@ -17,20 +17,20 @@
     "Social": 82,
     "Streaming": 1,
     "TV": 1,
-    "Tools": 1,
+    "Tools": 2,
     "Utilities": 1,
     "Utility": 657,
     "media": 1,
     "music": 1
   },
   "platforms": {
-    "Android": 1639,
+    "Android": 1640,
     "PC": 240,
     "TV": 36,
     "Windows": 2,
     "pc": 1
   },
-  "total": 1918,
-  "withDirectDownload": 294,
-  "withHash": 3
+  "total": 1919,
+  "withDirectDownload": 295,
+  "withHash": 4
 }
