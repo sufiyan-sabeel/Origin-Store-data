@@ -3,14 +3,14 @@
   "repos": 1611,
   "mirrorRepos": 1554,
   "states": {
-    "downloadable": 1827,
-    "no-releases": 46,
+    "downloadable": 1824,
+    "no-releases": 49,
     "external-only": 42,
     "pending": 4
   },
   "reasons": {
-    "release with an installer asset": 1651,
-    "repository has no published releases": 46,
+    "release with an installer asset": 1648,
+    "repository has no published releases": 49,
     "direct download URL": 176,
     "releases exist but carry no APK asset": 42,
     "not resolved yet": 4
@@ -6989,8 +6989,8 @@
       "name": "Thor",
       "host": "github",
       "repo": "trinadhthatakula/thor",
-      "state": "downloadable",
-      "reason": "release with an installer asset"
+      "state": "no-releases",
+      "reason": "repository has no published releases"
     },
     {
       "id": "roxum-ide",
@@ -9717,8 +9717,8 @@
       "name": "Kamkaaj",
       "host": "github",
       "repo": "aiwebnix-oss/kamkaaj",
-      "state": "downloadable",
-      "reason": "release with an installer asset"
+      "state": "no-releases",
+      "reason": "repository has no published releases"
     },
     {
       "id": "finamp",
@@ -9821,8 +9821,8 @@
       "name": "ClipNest ",
       "host": "github",
       "repo": "aiwebnix-oss/clipnest-app",
-      "state": "downloadable",
-      "reason": "release with an installer asset"
+      "state": "no-releases",
+      "reason": "repository has no published releases"
     },
     {
       "id": "uhabits",
