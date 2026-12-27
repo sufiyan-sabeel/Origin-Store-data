@@ -3,14 +3,14 @@
   "repos": 1611,
   "mirrorRepos": 1554,
   "states": {
-    "downloadable": 1824,
-    "no-releases": 49,
+    "downloadable": 1823,
+    "no-releases": 50,
     "external-only": 42,
     "pending": 4
   },
   "reasons": {
-    "release with an installer asset": 1648,
-    "repository has no published releases": 49,
+    "release with an installer asset": 1647,
+    "repository has no published releases": 50,
     "direct download URL": 176,
     "releases exist but carry no APK asset": 42,
     "not resolved yet": 4
@@ -14309,8 +14309,8 @@
       "name": "TV Tools",
       "host": "github",
       "repo": "avithegod2010/tv-tools",
-      "state": "downloadable",
-      "reason": "release with an installer asset"
+      "state": "no-releases",
+      "reason": "repository has no published releases"
     },
     {
       "id": "openlock",
