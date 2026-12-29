@@ -6,15 +6,15 @@
 
 | State | Listings |
 | --- | --- |
-| downloadable | 1823 |
-| no-releases | 50 |
+| downloadable | 1822 |
+| no-releases | 51 |
 | external-only | 42 |
 | pending | 4 |
 
 | Reason | Listings |
 | --- | --- |
-| release with an installer asset | 1647 |
+| release with an installer asset | 1646 |
 | direct download URL | 176 |
-| repository has no published releases | 50 |
+| repository has no published releases | 51 |
 | releases exist but carry no APK asset | 42 |
 | not resolved yet | 4 |
