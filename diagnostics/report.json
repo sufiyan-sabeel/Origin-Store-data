@@ -3,17 +3,17 @@
   "repos": 1611,
   "mirrorRepos": 1554,
   "states": {
-    "downloadable": 1805,
+    "downloadable": 1821,
     "no-releases": 52,
     "external-only": 42,
-    "pending": 20
+    "pending": 4
   },
   "reasons": {
-    "release with an installer asset": 1629,
+    "release with an installer asset": 1645,
     "repository has no published releases": 52,
     "direct download URL": 176,
     "releases exist but carry no APK asset": 42,
-    "not resolved yet": 20
+    "not resolved yet": 4
   },
   "listings": [
     {
@@ -3597,8 +3597,8 @@
       "name": "FitoTrack",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "eu.artectrex.bunny",
@@ -3613,8 +3613,8 @@
       "name": "CoMaps",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "facedown",
@@ -4421,8 +4421,8 @@
       "name": "RivoPhoneApp",
       "host": "github",
       "repo": "user-grinch/rivophoneapp",
-      "state": "downloadable",
-      "reason": "release with an installer asset"
+      "state": "no-releases",
+      "reason": "repository has no published releases"
     },
     {
       "id": "monogram",
@@ -5373,8 +5373,8 @@
       "name": "Gadgetbridge",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "study4u",
@@ -5749,8 +5749,8 @@
       "name": "Transistor",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "quick-slate",
@@ -7301,8 +7301,8 @@
       "name": "Stayput",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "blur-autoclicker",
@@ -10253,8 +10253,8 @@
       "name": "Ion Launcher",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "lumen",
@@ -13749,56 +13749,56 @@
       "name": "Wafrn Rn",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "jetbird",
       "name": "JetBird",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "2fa",
       "name": "2fa",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "fire2kodi",
       "name": "Fire2kodi",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "hw-fido2-provider",
       "name": "Hw Fido2 Provider",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "gitnex",
       "name": "GitNex",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "calendula",
       "name": "Calendula",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "melo",
@@ -13909,8 +13909,8 @@
       "name": "Skylib",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "mirutime",
@@ -14029,8 +14029,8 @@
       "name": "VYRA",
       "host": "github",
       "repo": "iconicaashu/vyra",
-      "state": "no-releases",
-      "reason": "repository has no published releases"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "spectra",
@@ -14109,8 +14109,8 @@
       "name": "ASComplete",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "mpv-infinity",
@@ -14517,8 +14517,8 @@
       "name": "Bike bridge ",
       "host": "codeberg",
       "repo": null,
-      "state": "pending",
-      "reason": "not resolved yet"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "app-verifier-bg",
