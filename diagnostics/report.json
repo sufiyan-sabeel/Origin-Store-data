@@ -1,18 +1,18 @@
 {
   "total": 1919,
   "repos": 1611,
-  "mirrorRepos": 1554,
+  "mirrorRepos": 1555,
   "states": {
-    "downloadable": 1821,
-    "no-releases": 52,
-    "external-only": 42,
+    "downloadable": 1820,
+    "no-releases": 54,
+    "external-only": 41,
     "pending": 4
   },
   "reasons": {
-    "release with an installer asset": 1645,
-    "repository has no published releases": 52,
+    "release with an installer asset": 1644,
+    "repository has no published releases": 54,
     "direct download URL": 176,
-    "releases exist but carry no APK asset": 42,
+    "releases exist but carry no APK asset": 41,
     "not resolved yet": 4
   },
   "listings": [
@@ -6837,8 +6837,8 @@
       "name": "Vita3K",
       "host": "github",
       "repo": "vita3k/vita3k",
-      "state": "downloadable",
-      "reason": "release with an installer asset"
+      "state": "no-releases",
+      "reason": "repository has no published releases"
     },
     {
       "id": "muzicx",
@@ -10261,8 +10261,8 @@
       "name": "Lumen",
       "host": "github",
       "repo": "krambovic/lumen",
-      "state": "external-only",
-      "reason": "releases exist but carry no APK asset"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "wishifiles",
@@ -11205,8 +11205,8 @@
       "name": "Spotifusion",
       "host": "github",
       "repo": "p1di/spotifusion",
-      "state": "downloadable",
-      "reason": "release with an installer asset"
+      "state": "no-releases",
+      "reason": "repository has no published releases"
     },
     {
       "id": "trackhop",
