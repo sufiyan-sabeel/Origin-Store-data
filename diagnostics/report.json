@@ -1,18 +1,18 @@
 {
   "total": 1919,
   "repos": 1611,
-  "mirrorRepos": 1555,
+  "mirrorRepos": 1556,
   "states": {
-    "downloadable": 1820,
-    "no-releases": 54,
-    "external-only": 41,
+    "downloadable": 1822,
+    "no-releases": 53,
+    "external-only": 40,
     "pending": 4
   },
   "reasons": {
-    "release with an installer asset": 1644,
-    "repository has no published releases": 54,
+    "release with an installer asset": 1646,
+    "repository has no published releases": 53,
     "direct download URL": 176,
-    "releases exist but carry no APK asset": 41,
+    "releases exist but carry no APK asset": 40,
     "not resolved yet": 4
   },
   "listings": [
@@ -6837,8 +6837,8 @@
       "name": "Vita3K",
       "host": "github",
       "repo": "vita3k/vita3k",
-      "state": "no-releases",
-      "reason": "repository has no published releases"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "muzicx",
@@ -13229,8 +13229,8 @@
       "name": "Prism Download Manager",
       "host": "github",
       "repo": "fortography/prism-download-manager",
-      "state": "external-only",
-      "reason": "releases exist but carry no APK asset"
+      "state": "downloadable",
+      "reason": "release with an installer asset"
     },
     {
       "id": "zephyr-weather",
